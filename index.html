@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vignesh Gnanadurai — Senior DevOps Engineer</title>
+  <meta name="description" content="Vignesh Gnanadurai – Senior Software Engineer & DevOps Engineer specializing in AWS, Kubernetes, Docker, Terraform, and CI/CD from Chennai, India." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Canvas for particle background -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>VG<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#certifications" class="nav-link">Certs</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
+          <span class="theme-icon sun">☀️</span>
+          <span class="theme-icon moon">🌙</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="hero-section">
+    <div class="hero-glow glow-1"></div>
+    <div class="hero-glow glow-2"></div>
+    <div class="hero-content" data-parallax="0.3">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Vignesh<br /><span class="name-accent">Gnanadurai</span></h1>
+      <div class="hero-role">
+        <span class="role-prefix">&gt;_</span>
+        <span id="typing-text"></span>
+        <span class="typing-cursor">|</span>
+      </div>
+      <p class="hero-location">📍 Chennai, India</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">
+          <span>View Projects</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-secondary">Hire Me</a>
+      </div>
+      <div class="hero-floating-badges">
+        <span class="badge float-1">AWS ☁️</span>
+        <span class="badge float-2">K8s 🚀</span>
+        <span class="badge float-3">Docker 🐳</span>
+        <span class="badge float-4">Terraform 🔧</span>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">About <span class="accent">Me</span></h2>
+      <div class="about-grid">
+        <div class="about-card glass-card floating-card reveal" id="profile-card">
+          <div class="profile-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-inner">
+              <span class="avatar-emoji">👨‍💻</span>
+            </div>
+            <div class="avatar-orbit">
+              <span class="orbit-item">⚙️</span>
+            </div>
+          </div>
+          <h3 class="profile-name">Vignesh Gnanadurai</h3>
+          <p class="profile-title">Senior Software Engineer</p>
+          <div class="profile-status">
+            <span class="status-dot"></span> Available for opportunities
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <p class="about-description">
+            I'm a passionate <strong>DevOps Engineer</strong> with <strong>4+ years</strong> of hands-on experience transforming infrastructure into reliable, scalable, automated systems. I live in the intersection of development and operations — automating everything, shipping fast, and sleeping well.
+          </p>
+          <p class="about-description">
+            My expertise spans across <strong>cloud computing</strong>, <strong>CI/CD pipelines</strong>, container orchestration with <strong>Kubernetes</strong>, infrastructure-as-code with <strong>Terraform</strong>, and hardened <strong>Linux</strong> environments.
+          </p>
+          <div class="about-stats">
+            <div class="stat-card glass-card">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-card glass-card">
+              <span class="stat-number">20+</span>
+              <span class="stat-label">Projects Deployed</span>
+            </div>
+            <div class="stat-card glass-card">
+              <span class="stat-number">3</span>
+              <span class="stat-label">Companies</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <h2 class="section-title reveal">Tech <span class="accent">Stack</span></h2>
+      <p class="section-subtitle reveal">Tools and technologies I wield daily</p>
+      <div class="skills-grid">
+        <div class="skill-card glass-card tilt-card reveal" data-skill="AWS">
+          <div class="skill-icon">☁️</div>
+          <h3 class="skill-name">AWS</h3>
+          <p class="skill-desc">EC2, S3, Lambda, EKS, RDS, IAM, CloudWatch</p>
+          <div class="skill-bar"><div class="skill-fill" data-level="90"></div></div>
+        </div>
+        <div class="skill-card glass-card tilt-card reveal" data-skill="Kubernetes">
+          <div class="skill-icon">🚀</div>
+          <h3 class="skill-name">Kubernetes</h3>
+          <p class="skill-desc">Cluster management, Helm, Ingress, RBAC</p>
+          <div class="skill-bar"><div class="skill-fill" data-level="88"></div></div>
+        </div>
+        <div class="skill-card glass-card tilt-card reveal" data-skill="Docker">
+          <div class="skill-icon">🐳</div>
+          <h3 class="skill-name">Docker</h3>
+          <p class="skill-desc">Containerization, multi-stage builds, Compose</p>
+          <div class="skill-bar"><div class="skill-fill" data-level="92"></div></div>
+        </div>
+        <div class="skill-card glass-card tilt-card reveal" data-skill="Terraform">
+          <div class="skill-icon">🔧</div>
+          <h3 class="skill-name">Terraform</h3>
+          <p class="skill-desc">IaC, modules, state management, workspaces</p>
+          <div class="skill-bar"><div class="skill-fill" data-level="85"></div></div>
+        </div>
+        <div class="skill-card glass-card tilt-card reveal" data-skill="CI/CD">
+          <div class="skill-icon">⚡</div>
+          <h3 class="skill-name">CI/CD</h3>
+          <p class="skill-desc">Jenkins, GitHub Actions, GitLab, ArgoCD</p>
+          <div class="skill-bar"><div class="skill-fill" data-level="87"></div></div>
+        </div>
+        <div class="skill-card glass-card tilt-card reveal" data-skill="Git">
+          <div class="skill-icon">🌿</div>
+          <h3 class="skill-name">Git</h3>
+          <p class="skill-desc">Version control, branching strategies, GitOps</p>
+          <div class="skill-bar"><div class="skill-fill" data-level="95"></div></div>
+        </div>
+        <div class="skill-card glass-card tilt-card reveal" data-skill="Linux">
+          <div class="skill-icon">🐧</div>
+          <h3 class="skill-name">Linux (RHEL)</h3>
+          <p class="skill-desc">Shell scripting, system administration, hardening</p>
+          <div class="skill-bar"><div class="skill-fill" data-level="89"></div></div>
+        </div>
+        <div class="skill-card glass-card tilt-card reveal" data-skill="Monitoring">
+          <div class="skill-icon">📊</div>
+          <h3 class="skill-name">Monitoring</h3>
+          <p class="skill-desc">Prometheus, Grafana, ELK Stack, CloudWatch</p>
+          <div class="skill-bar"><div class="skill-fill" data-level="82"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE SECTION -->
+  <section id="experience" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Experience <span class="accent">Timeline</span></h2>
+      <div class="timeline">
+
+        <div class="timeline-item reveal" data-side="right">
+          <div class="timeline-node">
+            <div class="node-ring"></div>
+            <div class="node-dot"></div>
+          </div>
+          <div class="timeline-card glass-card tilt-card">
+            <div class="timeline-header">
+              <span class="timeline-badge current">Current</span>
+              <span class="timeline-date">Dec 2024 – Present</span>
+            </div>
+            <h3 class="timeline-role">Senior Software Engineer</h3>
+            <p class="timeline-company">🏢 Hexaware Technologies</p>
+            <ul class="timeline-desc">
+              <li>Leading DevOps transformation initiatives and cloud migrations</li>
+              <li>Architecting scalable CI/CD pipelines for enterprise applications</li>
+              <li>Driving Kubernetes-based microservices deployment strategies</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag">AWS</span><span class="tag">Kubernetes</span><span class="tag">Terraform</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" data-side="left">
+          <div class="timeline-node">
+            <div class="node-ring"></div>
+            <div class="node-dot"></div>
+          </div>
+          <div class="timeline-card glass-card tilt-card">
+            <div class="timeline-header">
+              <span class="timeline-date">June 2022 – Dec 2024</span>
+            </div>
+            <h3 class="timeline-role">DevOps Engineer</h3>
+            <p class="timeline-company">🏢 MSys Technologies</p>
+            <ul class="timeline-desc">
+              <li>Automated infrastructure provisioning using Terraform and CloudFormation</li>
+              <li>Managed Kubernetes clusters and optimized container workloads</li>
+              <li>Built and maintained CI/CD pipelines with Jenkins and GitHub Actions</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag">Docker</span><span class="tag">Jenkins</span><span class="tag">Linux</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" data-side="right">
+          <div class="timeline-node">
+            <div class="node-ring"></div>
+            <div class="node-dot"></div>
+          </div>
+          <div class="timeline-card glass-card tilt-card">
+            <div class="timeline-header">
+              <span class="timeline-date">June 2022 – Dec 2024</span>
+            </div>
+            <h3 class="timeline-role">Software Engineer</h3>
+            <p class="timeline-company">🏢 MSys Technologies</p>
+            <ul class="timeline-desc">
+              <li>Developed automation scripts for deployment and monitoring</li>
+              <li>Collaborated on cloud resource optimization reducing costs by 30%</li>
+              <li>Implemented security best practices across AWS environments</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag">AWS</span><span class="tag">Python</span><span class="tag">Bash</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" data-side="left">
+          <div class="timeline-node">
+            <div class="node-ring"></div>
+            <div class="node-dot"></div>
+          </div>
+          <div class="timeline-card glass-card tilt-card">
+            <div class="timeline-header">
+              <span class="timeline-date">2019 – 2020</span>
+            </div>
+            <h3 class="timeline-role">Graduate Engineering Trainee</h3>
+            <p class="timeline-company">🏢 Shyam Steel Industries</p>
+            <ul class="timeline-desc">
+              <li>Gained foundational engineering and operational experience</li>
+              <li>Supported process improvement and automation initiatives</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag">Engineering</span><span class="tag">Operations</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS SECTION -->
+  <section id="certifications" class="section cert-section">
+    <div class="container">
+      <h2 class="section-title reveal">Certifications &amp; <span class="accent">Education</span></h2>
+      <div class="cert-grid">
+
+        <div class="cert-card glass-card tilt-card reveal">
+          <div class="cert-glow"></div>
+          <div class="cert-icon">☁️</div>
+          <h3 class="cert-name">AWS Educate</h3>
+          <p class="cert-sub">Introduction to Cloud 101</p>
+          <div class="cert-badge">Amazon Web Services</div>
+        </div>
+
+        <div class="cert-card glass-card tilt-card reveal">
+          <div class="cert-glow"></div>
+          <div class="cert-icon">🚀</div>
+          <h3 class="cert-name">CKA</h3>
+          <p class="cert-sub">Certified Kubernetes Administrator</p>
+          <div class="cert-badge">CNCF</div>
+        </div>
+
+        <div class="cert-card glass-card tilt-card reveal edu-card">
+          <div class="cert-glow"></div>
+          <div class="cert-icon">🎓</div>
+          <h3 class="cert-name">B.E. Mechanical Engineering</h3>
+          <p class="cert-sub">Bachelor of Engineering</p>
+          <div class="cert-badge">University Graduate</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Featured <span class="accent">Projects</span></h2>
+      <p class="section-subtitle reveal">Real-world DevOps solutions built for scale</p>
+      <div class="projects-grid">
+
+        <div class="project-card glass-card tilt-card reveal">
+          <div class="project-header">
+            <span class="project-icon">☁️</span>
+            <div class="project-links">
+              <a href="#" class="icon-btn" title="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.1.82-.26.82-.58v-2.03c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.1-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.3.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.3-1.23 3.3-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.9 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Kubernetes EKS Cluster Automation</h3>
+          <p class="project-desc">Fully automated EKS cluster provisioning using Terraform with IAM roles, autoscaling groups, and multi-AZ node groups. Integrated with ArgoCD for GitOps continuous delivery.</p>
+          <div class="project-tags">
+            <span class="tag">AWS EKS</span><span class="tag">Terraform</span><span class="tag">ArgoCD</span><span class="tag">Helm</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-card tilt-card reveal">
+          <div class="project-header">
+            <span class="project-icon">⚡</span>
+            <div class="project-links">
+              <a href="#" class="icon-btn" title="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.1.82-.26.82-.58v-2.03c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.1-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.3.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.3-1.23 3.3-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.9 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Zero-Downtime CI/CD Pipeline</h3>
+          <p class="project-desc">Built a GitHub Actions pipeline with blue-green deployment strategy on AWS ECS. Automated testing, Docker image builds, ECR pushes, and Slack notifications for every release.</p>
+          <div class="project-tags">
+            <span class="tag">GitHub Actions</span><span class="tag">Docker</span><span class="tag">AWS ECS</span><span class="tag">ECR</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-card tilt-card reveal">
+          <div class="project-header">
+            <span class="project-icon">🔍</span>
+            <div class="project-links">
+              <a href="#" class="icon-btn" title="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.1.82-.26.82-.58v-2.03c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.1-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.3.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.3-1.23 3.3-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.9 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Cloud Monitoring & Alerting Stack</h3>
+          <p class="project-desc">Deployed a full observability stack using Prometheus, Grafana, and AlertManager on Kubernetes. Configured custom dashboards and PagerDuty integrations for 24/7 SLA monitoring.</p>
+          <div class="project-tags">
+            <span class="tag">Prometheus</span><span class="tag">Grafana</span><span class="tag">Kubernetes</span><span class="tag">AlertManager</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-card tilt-card reveal">
+          <div class="project-header">
+            <span class="project-icon">🔒</span>
+            <div class="project-links">
+              <a href="#" class="icon-btn" title="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.1.82-.26.82-.58v-2.03c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.1-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.3.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.3-1.23 3.3-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.9 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Infrastructure Security Hardening</h3>
+          <p class="project-desc">Implemented CIS benchmark compliance automation for RHEL servers using Ansible playbooks. Covered SSH hardening, firewall rules, audit logging, and automated compliance reporting.</p>
+          <div class="project-tags">
+            <span class="tag">Ansible</span><span class="tag">RHEL</span><span class="tag">CIS</span><span class="tag">Security</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <h2 class="section-title reveal">Get In <span class="accent">Touch</span></h2>
+      <p class="section-subtitle reveal">Have a project or opportunity? Let's build something great together.</p>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item glass-card">
+            <span class="contact-icon">📧</span>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:vignesh.gnanadurai@email.com" class="contact-value">vignesh.gnanadurai@email.com</a>
+            </div>
+          </div>
+          <div class="contact-item glass-card">
+            <span class="contact-icon">💼</span>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://linkedin.com/in/vigneshgnanadurai" target="_blank" class="contact-value">linkedin.com/in/vigneshgnanadurai</a>
+            </div>
+          </div>
+          <div class="contact-item glass-card">
+            <span class="contact-icon">📍</span>
+            <div>
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Chennai, India</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form glass-card reveal" id="contact-form">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Send Message</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+          <p id="form-msg" class="form-msg"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">
+        Crafted with ❤️ by <span class="accent">Vignesh Gnanadurai</span> · <span class="mono">© 2025</span>
+      </p>
+      <p class="footer-tagline mono">&lt;anti-gravity mode: ON /&gt;</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
